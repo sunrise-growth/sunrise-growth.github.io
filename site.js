@@ -37,6 +37,24 @@
     app.addEventListener("focusout", function (event) { if (!app.contains(event.relatedTarget)) setOpen(false); });
   }
 
+  /* 問筊頁的介紹影片：預設靜音自動播放，按鈕開關聲音；系統設定「減少動態效果」時不自動播放，改用播放器的控制列 */
+  var film = document.querySelector(".film-video");
+  var sound = document.querySelector(".film-sound");
+  if (film) {
+    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      film.autoplay = false; film.pause(); film.controls = true;
+      if (sound) sound.hidden = true;
+    }
+    if (sound) {
+      sound.addEventListener("click", function () {
+        film.muted = !film.muted;
+        if (!film.muted && film.paused) film.play();
+        sound.setAttribute("aria-pressed", film.muted ? "false" : "true");
+        sound.textContent = sound.getAttribute(film.muted ? "data-off" : "data-on");
+      });
+    }
+  }
+
   /* 支援頁：題目可以收合；網址指到某一題時自動打開 */
   var questions = Array.prototype.slice.call(document.querySelectorAll("details.qa"));
   if (!questions.length) return;

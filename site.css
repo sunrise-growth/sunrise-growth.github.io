@@ -166,6 +166,17 @@ button { font: inherit; color: inherit; }
 /* app page */
 .shots { display: grid; grid-template-columns: repeat(3, minmax(0, 232px)); gap: 16px; margin-top: 56px; }
 .shots-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: 960px; }
+.shots-6 { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 760px; row-gap: 28px; }
+/* 問筊頁開場：右邊是直式的介紹影片（靜音自動播放，可以開聲音） */
+.hero-app { display: grid; grid-template-columns: minmax(0, 1fr) minmax(240px, 340px); gap: 72px; align-items: stretch; }
+.hero-app-text { display: flex; flex-direction: column; justify-content: space-between; min-width: 0; }
+.hero-app .hero-foot { margin-top: 72px; }
+.film { position: relative; margin: 0 0 44px; animation: rise 1.4s var(--ease) .35s both; }
+.film-video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: cover; background: #efece6; }
+.film-sound { position: absolute; right: 12px; bottom: 12px; padding: 7px 14px; border: 0; border-radius: 999px; background: rgba(21, 21, 21, .58); color: #fff; font: inherit; font-size: 12px; font-weight: 400; letter-spacing: .14em; line-height: 1.4; cursor: pointer; transition: background .3s var(--ease); }
+.film-sound:hover { background: rgba(21, 21, 21, .78); }
+.film-sound:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+html[lang="en"] .film-sound { letter-spacing: .04em; }
 .report .shots { margin-top: 28px; }
 .shot .box { display: grid; place-items: center; aspect-ratio: 216 / 312; background: var(--stone); }
 .shot img { width: 62%; border-radius: 12% / 5.5%; box-shadow: 0 0 0 1px var(--edge); }
@@ -332,7 +343,11 @@ html[lang="en"] .facts-row dt, html[lang="en"] .shot figcaption { letter-spacing
   .group-sm { margin-top: 56px; }
   .sm-report div { gap: 14px; }
   .shots, .shots-4 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 36px; }
-  .shots-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .shots-4, .shots-6 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .shots-6 { row-gap: 18px; }
+  .hero-app { grid-template-columns: 1fr; gap: 0; }
+  .hero-app .hero-foot { margin-top: 64px; }
+  .film { width: min(100%, 340px); margin: 8px 0 40px; }
   .report .shots { margin-top: 18px; }
   .shot img { width: 66%; }
   .shot figcaption { letter-spacing: .12em; }
