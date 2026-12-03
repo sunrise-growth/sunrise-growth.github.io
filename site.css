@@ -259,6 +259,14 @@ html[lang="en"] .film-sound { letter-spacing: .04em; }
 .footer-links a:hover { color: var(--ink); }
 .footer-links a[href^="mailto"] { font-family: var(--latin), var(--font); }
 .copyright { margin-top: 40px; font-size: 12px; font-weight: 400; letter-spacing: .1em; color: var(--muted); }
+.trademark { margin-top: 8px; font-size: 11px; font-weight: 400; line-height: 1.7; letter-spacing: .06em; color: var(--muted); }
+
+/* App Store 下載圖示：Apple 的原圖不加效果；四周留圖高四分之一的空白，螢幕上至少 40px 高 */
+.store-badge { display: inline-block; margin-top: 11px; padding: 0; line-height: 0; }
+.store-badge img { display: block; width: auto; height: 44px; }
+.store-badge:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
+.hero-meta .store-badge { margin-top: 14px; }
+.r-text + .store-badge { margin: 22px 0 8px; }
 
 /* wrapping of Chinese display lines */
 .hero-statement, .statement, .slogan, .r-text, .page-title, .note { word-break: keep-all; overflow-wrap: anywhere; }
