@@ -1,0 +1,99 @@
+/* 「爆單!手搖店長」九頁（中、英、日各三頁）才有的樣式，接在 site.css 後面，不改原本的樣式 */
+
+/* ===== 選單的小標題（site.css 最後面有一樣的一段，要改就兩邊一起改）===== */
+.nav .nav-menu .nav-menu-head { padding: 4px 0 2px; font-size: 12px; letter-spacing: .1em; color: var(--ink); white-space: nowrap; }
+.nav .nav-menu li + .nav-menu-head { margin-top: 12px; padding-top: 14px; border-top: 1px solid var(--hair); }
+/* ===== 選單的小標題結束 ===== */
+
+/* 公司名稱只有英文一行，字比原本的第二行大一點 */
+.page-game .wordmark { justify-content: center; }
+.page-game .wordmark .en { margin-top: 0; font-size: 14px; letter-spacing: .06em; color: var(--ink); white-space: nowrap; }
+
+/* 三種語言，所以切換語言的按鈕有兩顆 */
+.lang-group { display: flex; flex: none; gap: 8px; margin-left: -8px; }
+.lang-group .lang-switch { margin-left: 0; }
+@media (max-width: 1180px) { .lang-group { grid-column: 2; grid-row: 1; margin-left: 0; } }
+
+/* 日文：漢字的寫法和中文不同，要用日文字型；標題照詞組換行，字距比中文小一點 */
+[lang="ja"] { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif; }
+html[lang="ja"] { --font: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif; line-break: strict; }
+html[lang="ja"] [lang="zh-Hant"] { font-family: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif; }
+html[lang="ja"] .hero-statement, html[lang="ja"] .statement, html[lang="ja"] .page-title, html[lang="ja"] .label, html[lang="ja"] .qa h3 { word-break: normal; word-break: auto-phrase; }
+html[lang="ja"] .nav { letter-spacing: .06em; }
+html[lang="ja"] .nav ul { gap: 28px; }
+html[lang="ja"] .label, html[lang="ja"] .doc-section > .label { letter-spacing: .08em; }
+html[lang="ja"] .statement { font-size: 28px; letter-spacing: .02em; }
+html[lang="ja"] .r-row { grid-template-columns: 132px 1fr; }
+html[lang="ja"] .features .r-row > dt { letter-spacing: .04em; }
+html[lang="ja"] .features dd, html[lang="ja"] .page-intro, html[lang="ja"] .qa h3 { letter-spacing: .01em; }
+html[lang="ja"] .page-title { letter-spacing: .04em; }
+@media (max-width: 400px) { html[lang="ja"] .page-title { font-size: 26px; letter-spacing: 0; } }
+html[lang="ja"] .link-row span { word-break: keep-all; overflow-wrap: anywhere; }
+/* 標題裡用 .nobr 分段，不要套用 site.css 給標題小字（.label span）的樣式 */
+.page-game .label .nobr { display: inline; margin: 0; font-size: inherit; letter-spacing: inherit; color: inherit; }
+html[lang="ja"] .shot figcaption, html[lang="ja"] .facts-row dt, html[lang="ja"] .footer-links { letter-spacing: .06em; }
+
+/* 開場：App 圖示、遊戲名稱、手機畫面的影片 */
+.app-icon { width: 96px; height: 96px; margin-bottom: 36px; border-radius: 22.5%; box-shadow: 0 0 0 1px var(--edge); }
+.page-game .h1-zh { font-size: clamp(34px, 5.2vw, 72px); letter-spacing: .08em; }
+html[lang="en"] .page-game .h1-zh { font-size: clamp(38px, 5.6vw, 80px); letter-spacing: 0; }
+html[lang="ja"] .page-game .h1-zh { font-size: clamp(28px, 4.2vw, 58px); letter-spacing: .02em; }
+.film-phone .film-video { aspect-ratio: 600 / 1304; border-radius: 12% / 5.5%; box-shadow: 0 0 0 1px var(--edge); background: #bfe3f2; }
+
+/* 遊戲畫面：整張手機畫面放滿，一排三張 */
+.shots-game { max-width: 820px; gap: 40px 28px; }
+.shots-game .shot .box { aspect-ratio: 600 / 1304; }
+.shots-game .shot img { width: 100%; }
+.shots-game .shot figcaption { margin-top: 14px; text-align: center; }
+
+/* 小格子裡的字只在標點和空格換行，不會切在詞的中間 */
+.page-game .facts-row dd { word-break: keep-all; }
+.page-game .prose b { font-weight: 500; color: var(--ink); }
+html[lang="en"] .page-game .prose b { font-weight: 600; }
+.prose.lead-list p { margin-top: 22px; }
+
+/* 信箱：不要在連字號斷行，也不要比旁邊的字細 */
+.page-game .page-intro a[href^="mailto"], .page-game .help-note a[href^="mailto"] { white-space: nowrap; }
+.page-game .prose a[href^="mailto"], .page-game .help-note a { font-weight: 400; }
+
+@media (max-width: 820px) {
+  .app-icon { width: 80px; height: 80px; margin-bottom: 28px; }
+  html[lang="ja"] .statement { font-size: 19px; }
+  html[lang="ja"] .r-row { grid-template-columns: 1fr; }
+  .shots-game { gap: 24px 14px; }
+}
+@media (max-width: 600px) {
+  html[lang="ja"] .nav { letter-spacing: 0; }
+  /* 手機上只有三個連結：靠左排好，App 選單留在右邊 */
+  .page-game .nav { justify-content: space-between; }
+  html .page-game .nav .nav-main { flex: none; justify-content: flex-start; gap: clamp(12px, 5.6vw, 26px); }
+  .page-game .nav .nav-app { padding-left: 0; }
+}
+/* 最窄的 iPhone（320）：兩顆語言按鈕讓出位置，公司名稱才不會斷成兩行 */
+@media (max-width: 374px) {
+  .page-game .header-inner { column-gap: 10px; }
+  .page-game .site-header .wordmark .en { font-size: 13px; letter-spacing: .03em; }
+  .lang-group { gap: 6px; }
+  .lang-group .lang-switch { min-width: 38px; padding: 0 7px; letter-spacing: 0; }
+}
+
+/* 平板寬度（821–1180）：開場的說明、相關連結改成上下排，目錄兩欄，字才不會擠成好幾行 */
+@media (min-width: 821px) and (max-width: 1180px) {
+  .page-game .hero-foot { grid-template-columns: 1fr; gap: 14px; }
+  .page-game .hero-meta { justify-self: start; text-align: left; }
+  .page-game .link-row { grid-template-columns: 1fr; gap: 4px; }
+  .page-game .link-row span { text-align: left; }
+  .page-game .toc-list-long { columns: 2; }
+}
+@media (min-width: 601px) and (max-width: 820px) { .shots-game { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* 標題和目錄：每一行差不多長，不會最後一行只剩一兩個字，也不會切在詞的中間 */
+.page-game .hero-statement, .page-game .statement, .page-game .label, .page-game .toc-list a, .page-game .trademark { text-wrap: balance; }
+html[lang="en"] .page-game .hero-statement, html[lang="en"] .page-game .statement { word-break: normal; overflow-wrap: break-word; }
+html[lang="zh-Hant"] .page-game .label, html[lang="zh-Hant"] .page-game .toc-list a { word-break: keep-all; overflow-wrap: anywhere; }
+@media (max-width: 340px) { html[lang="zh-Hant"] .page-game .statement { font-size: 18px; } }
+
+/* 信箱、廣告編號、年份：英文和數字用同一種字型，不要拆成兩行 */
+.page-game .page-intro a[href^="mailto"] { font-family: var(--latin), var(--font); }
+.page-game [data-ad] b { font-family: var(--latin), var(--font); overflow-wrap: anywhere; }
+.page-game .copyright span { white-space: nowrap; }

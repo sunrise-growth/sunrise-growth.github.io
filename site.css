@@ -423,3 +423,8 @@ html[lang="en"] .facts-row dt, html[lang="en"] .shot figcaption { letter-spacing
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* ===== 選單的小標題（site.css 最後面有一樣的一段，要改就兩邊一起改）===== */
+.nav .nav-menu .nav-menu-head { padding: 4px 0 2px; font-size: 12px; letter-spacing: .1em; color: var(--ink); white-space: nowrap; }
+.nav .nav-menu li + .nav-menu-head { margin-top: 12px; padding-top: 14px; border-top: 1px solid var(--hair); }
+/* ===== 選單的小標題結束 ===== */
