@@ -170,7 +170,11 @@ button { font: inherit; color: inherit; }
 /* 問筊頁開場：右邊是直式的介紹影片（靜音自動播放，可以開聲音） */
 .hero-app { display: grid; grid-template-columns: minmax(0, 1fr) minmax(240px, 340px); gap: 72px; align-items: stretch; }
 .hero-app-text { display: flex; flex-direction: column; justify-content: space-between; min-width: 0; }
-.hero-app .hero-foot { margin-top: 72px; }
+.hero-app .hero-foot { margin-top: 88px; }
+/* 開場上面的留白縮小、文字從上面排起，下載圖示在第一個畫面裡就看得到（2026-12-23） */
+.page-app .hero { padding-top: 48px; }
+.page-app .hero-app-text { justify-content: flex-start; padding-top: 48px; }
+.hero-sub { margin-top: 8px; font-size: 15px; line-height: 1.9; letter-spacing: .04em; color: var(--muted); word-break: keep-all; text-wrap: balance; }
 .film { position: relative; margin: 0 0 44px; animation: rise 1.4s var(--ease) .35s both; }
 .film-video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: cover; background: #efece6; }
 .film-sound { position: absolute; right: 12px; bottom: 12px; padding: 7px 14px; border: 0; border-radius: 999px; background: rgba(21, 21, 21, .58); color: #fff; font: inherit; font-size: 12px; font-weight: 400; letter-spacing: .14em; line-height: 1.4; cursor: pointer; transition: background .3s var(--ease); }
@@ -178,9 +182,10 @@ button { font: inherit; color: inherit; }
 .film-sound:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 html[lang="en"] .film-sound { letter-spacing: .04em; }
 .report .shots { margin-top: 28px; }
-.shot .box { display: grid; place-items: center; aspect-ratio: 216 / 312; background: var(--stone); }
+/* 畫面靠左，跟下面的說明、整欄文字的左邊對齊（底是白色，置中的話看起來會歪） */
+.shot .box { display: block; background: var(--stone); }
 .shot img { width: 62%; border-radius: 12% / 5.5%; box-shadow: 0 0 0 1px var(--edge); }
-.shot figcaption { margin-top: 10px; font-size: 12px; font-weight: 400; letter-spacing: .2em; color: var(--muted); }
+.shot figcaption { margin-top: 14px; font-size: 12px; font-weight: 400; letter-spacing: .2em; color: var(--muted); }
 .features { margin-top: 64px; }
 .features .r-row { grid-column: auto; }
 .features .r-row > dt { display: block; height: auto; font-size: 13px; font-weight: 400; letter-spacing: .24em; line-height: 1.9; color: var(--ink); padding-top: 3px; }
@@ -354,14 +359,18 @@ html[lang="en"] .facts-row dt, html[lang="en"] .shot figcaption { letter-spacing
   .shots-4, .shots-6 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .shots-6 { row-gap: 18px; }
   .hero-app { grid-template-columns: 1fr; gap: 0; }
-  .hero-app .hero-foot { margin-top: 64px; }
-  .film { width: min(100%, 340px); margin: 8px 0 40px; }
+  .page-app { --section: 88px; }
+  .page-app .hero { padding-top: 40px; }
+  .page-app .hero-app-text { padding-top: 0; }
+  .hero-app .hero-foot { margin-top: 36px; }
+  .film { width: min(100%, 420px); margin: 8px 0 40px; }
   .report .shots { margin-top: 18px; }
-  .shot img { width: 66%; }
+  .shot img { width: 78%; }
   .shot figcaption { letter-spacing: .12em; }
   .features { margin-top: 44px; }
+  .features .r-row, html[lang="en"] .features .r-row { padding: 16px 0 18px; }
   .features dd { font-size: 15.5px; }
-  .facts-grid { grid-template-columns: 1fr 1fr; column-gap: 16px; }
+  .facts-grid { grid-template-columns: 1fr 1fr; column-gap: 16px; margin-top: 0; }
   .after-facts { margin-top: 28px; }
   .row .prose.lead-list { margin-top: 24px; }
   .link-row { grid-template-columns: 1fr; gap: 4px; padding: 20px 0 22px; }
