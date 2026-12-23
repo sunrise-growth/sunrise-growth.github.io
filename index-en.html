@@ -1,10 +1,10 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sunrise Growth Co., Ltd. 旭禾山有限公司</title>
-<meta name="description" content="Sunrise Growth Co., Ltd. (旭禾山有限公司) is a limited company in Taiwan, founded in March 2025. Our businesses are the travel accessories brand DAWNVIAN, app development, and intimate wellness retail.">
+<meta name="description" content="Sunrise Growth Co., Ltd. (旭禾山有限公司) is a Taiwanese company in travel goods and digital products, founded in March 2025. We run the travel goods brand DAWNVIAN and develop our own mobile apps.">
 <link rel="canonical" href="https://sunrise-growth.com/index-en.html">
 <link rel="alternate" hreflang="zh-Hant" href="https://sunrise-growth.com/">
 <link rel="alternate" hreflang="en" href="https://sunrise-growth.com/index-en.html">
@@ -16,263 +16,143 @@
 <meta property="og:locale:alternate" content="zh_TW">
 <meta property="og:url" content="https://sunrise-growth.com/index-en.html">
 <meta property="og:title" content="Sunrise Growth Co., Ltd. 旭禾山有限公司">
-<meta property="og:description" content="Our own brands, digital products and retail, each built steadily for the long term.">
+<meta property="og:description" content="A Taiwanese company in travel goods and digital products. We run the travel goods brand DAWNVIAN and develop our own mobile apps.">
 <meta property="og:image" content="https://sunrise-growth.com/og-company.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="旭禾山有限公司 Sunrise Growth Co., Ltd.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="light">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#eef8f3">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="site.css?v=2">
-<script src="site.js" defer></script>
+<link rel="preload" href="home-serif-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="home-serif-600.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "Organization", "name": "Sunrise Growth Co., Ltd.", "legalName": "旭禾山有限公司", "alternateName": "Sunrise Growth Co., Ltd.", "url": "https://sunrise-growth.com/index-en.html", "logo": "https://sunrise-growth.com/apple-touch-icon.png", "email": "service@sunrise-growth.com", "foundingDate": "2025-03"}
 </script>
+<style>
+@font-face{font-family:"SG Serif";font-weight:500;font-display:swap;src:url(home-serif-500.woff2) format("woff2")}
+@font-face{font-family:"SG Serif";font-weight:600;font-display:swap;src:url(home-serif-600.woff2) format("woff2")}
+:root{--ink:#0c3836;--acc:#0d7568;--bg:#eef8f3;--s1:#a9dccb;--s2:#ffd2b5;--way:#c3d8f7;--ct:#a9dccb}
+:root{--text:color-mix(in srgb,var(--ink) 82%,#555);--soft:color-mix(in srgb,var(--ink) 72%,var(--bg));--line:color-mix(in srgb,var(--ink) 18%,transparent);--off:color-mix(in srgb,var(--ink) 56%,var(--bg));--pad:56px;--hd:80px;--serif:"SG Serif","Noto Serif TC","Songti TC",serif;--ease:cubic-bezier(.2,.8,.2,1);--wf:clamp(60px,7.4vw,118px);--mt:11vh}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:var(--hd);-webkit-text-size-adjust:100%}
+body{font-family:"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;font-size:16px;line-height:1.85;color:var(--text);background:var(--bg);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}ul{list-style:none}
+a{color:inherit;text-underline-offset:.3em;text-decoration-thickness:1px}
+:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;color:var(--ink);line-height:1.45}
+h4{font-size:17px;font-weight:600;color:var(--ink);line-height:1.6}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;background:#fff;padding:8px 14px;z-index:20}
+
+/* 頁首 */
+.hd{position:sticky;top:0;z-index:10;height:var(--hd);padding:0 var(--pad);display:flex;align-items:center;justify-content:space-between;background:var(--bg)}
+.brand{font-family:var(--serif);font-weight:600;font-size:21px;line-height:1;color:var(--acc);text-decoration:none;white-space:nowrap}
+.nav{display:flex;gap:36px;font-size:15px}.nav a{text-decoration:none;color:var(--ink);padding:8px 0;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .35s var(--ease)}.nav a:hover{background-size:100% 1px}
+.mnav{display:none;position:relative}.mnav summary{list-style:none;cursor:pointer;padding:10px 0 10px 16px;font-size:15px;color:var(--ink)}.mnav summary::-webkit-details-marker{display:none}.mnav nav{position:absolute;right:0;top:46px;width:176px;padding:8px 20px;background:#fff;border:1px solid var(--line)}.mnav nav a{display:block;padding:11px 0;text-decoration:none}
+
+/* 第一屏 */
+.hero{padding:0 var(--pad) 12vh;display:flex;flex-direction:column;gap:clamp(28px,5vh,52px)}
+.mark{font-family:var(--serif);font-weight:600;font-size:var(--wf);line-height:1;color:var(--acc);white-space:nowrap;margin:var(--mt) 0 0 -.04em}
+.hero .t{display:grid;grid-template-columns:1.5fr 1fr;gap:56px;align-items:end}
+.hero h1{font-size:clamp(26px,2.9vw,42px)}.hero p{max-width:32em}
+.ln{display:block;overflow:clip;overflow-clip-margin:.1em}.ln>span{display:block}
+
+/* 事業內容：預設是一段一段往下排，支援捲動動態的瀏覽器才改成固定畫面 */
+.bl{display:none}
+.sc{display:grid;grid-template-columns:1fr 1.45fr}
+.sc .tx{padding:64px var(--pad);align-self:center}.sc h3{font-size:36px;margin-bottom:14px}
+.sc li{padding:15px 0;border-top:1px solid var(--line)}.sc ul{margin-top:26px}.sc li a{font-size:15px;color:var(--acc)}
+.st{min-height:620px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.s1 .st{background:var(--s1)}.s2 .st{background:var(--s2);gap:4%}
+.chg{width:min(74%,680px)}
+.s2 .ph{width:23%;max-width:236px;border-radius:24px;box-shadow:0 1px 2px rgba(60,40,30,.14),0 26px 44px -20px rgba(90,45,20,.45)}
+
+/* 下半頁 */
+.row{padding:112px var(--pad);display:grid;grid-template-columns:1fr 1.45fr;gap:0 var(--pad)}.row.way{background:var(--way)}#contact{background:var(--ct)}
+.row h2{font-size:32px}.way p{font-family:var(--serif);font-weight:500;color:var(--ink);font-size:clamp(21px,2vw,29px);line-height:1.85;max-width:25em}
+.pf div{display:grid;grid-template-columns:9em 1fr;padding:15px 0;border-bottom:1px solid var(--line)}.pf div:first-child{padding-top:6px}.pf dt{color:var(--soft)}.pf dd{color:var(--ink)}
+.mail{display:inline-block;font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;margin-top:10px;font-size:clamp(20px,2.7vw,38px);line-height:1.5;color:var(--ink);text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat;transition:background-size .5s var(--ease)}.mail:hover{background-size:0 1px;background-position:100% 100%}
+.ft{padding:26px var(--pad);background:var(--ct);font-size:13px;color:var(--ink);display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 32px}
+
+@media(max-width:899px){:root{--pad:22px;--hd:64px}.nav{display:none}.mnav{display:block}:root{--mt:8vh}.hero{padding-bottom:9vh;gap:26px}.hero .t{grid-template-columns:1fr;gap:18px}.hero h1 br{display:none}.sc{grid-template-columns:1fr}.sc .st{order:-1;min-height:0;aspect-ratio:1/1}.sc .tx{padding:36px var(--pad) 72px}.sc h3{font-size:29px}.chg{width:88%}.s2 .ph{width:28%;border-radius:14px}.row{grid-template-columns:1fr;gap:24px;padding:80px var(--pad)}.row h2{font-size:27px}.pf div{grid-template-columns:8em 1fr}}
+
+/* ───── 動態：只在使用者沒有關閉動態時啟用 ───── */
+@media(prefers-reduced-motion:no-preference){
+ @keyframes up{from{transform:translateY(110%)}}
+ .hero .ln>span{animation:up 1s var(--ease) .15s backwards}.hero .ln+.ln>span{animation-delay:.27s}
+ @keyframes fade{from{opacity:0}}.hero p{animation:fade .9s ease .75s backwards}
+
+ @supports((animation-timeline:view()) and (animation-range:entry)){
+  /* 公司名從第一屏縮進左上角，變成頁首字標 */
+  @media(min-width:900px) and (min-height:640px){
+   .mark{position:fixed;z-index:11;left:var(--pad);top:calc(var(--hd) + var(--mt));margin:0;transform-origin:0 0;pointer-events:none;animation:dock linear both;animation-timeline:scroll(root);animation-range:0 calc(var(--hd)/2 + var(--mt) + 10px)}
+   .hero::before{content:"";height:calc(var(--mt) + var(--wf));flex:none}
+   @keyframes dock{to{transform:translateY(calc((var(--hd) - 21px)/2 - var(--hd) - var(--mt))) scale(tan(atan2(21px,var(--wf))))}}
+   .brand{animation:show linear both;animation-timeline:scroll(root);animation-range:calc(var(--hd)/2 + var(--mt)) calc(var(--hd)/2 + var(--mt) + 24px)}
+   @keyframes show{from{opacity:0}}
+
+   /* 兩個事業固定在同一個畫面裡換 */
+   .biz{height:340vh;view-timeline:--biz block;position:relative}
+   .pin{position:sticky;top:var(--hd);height:calc(100vh - var(--hd));overflow:hidden}
+   .bl{display:block;position:absolute;z-index:3;left:var(--pad);top:clamp(28px,7vh,72px)}
+   .bl a{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(28px,2.9vw,42px);line-height:1.6;color:var(--ink);text-decoration:none;transform-origin:0 50%;animation:on1 linear both;animation-timeline:--biz;animation-range:contain 0% contain 100%}
+   .bl a:nth-child(2){animation-name:on2}
+   @keyframes on1{0%,45%{color:var(--acc)}57%,100%{color:var(--off)}}
+   @keyframes on2{0%,45%{color:var(--off)}57%,100%{color:var(--acc)}}
+   .sc{position:absolute;inset:0;pointer-events:none}.sc h3{position:absolute;clip-path:inset(50%)}
+   .sc .tx{align-self:end;padding:0 var(--pad) clamp(28px,6vh,64px);pointer-events:auto;animation:t1 linear both;animation-timeline:--biz;animation-range:contain 0% contain 100%}
+   .s2 .tx{animation-name:t2}
+   @keyframes t1{0%,43%{opacity:1;transform:none;visibility:visible}50%,100%{opacity:0;transform:translateY(-24px);visibility:hidden}}
+   @keyframes t2{0%,51%{opacity:0;transform:translateY(28px);visibility:hidden}58%,100%{opacity:1;transform:none;visibility:visible}}
+   .st{min-height:0;height:100%}
+   .s2 .st{animation:w2 linear both;animation-timeline:--biz;animation-range:contain 0% contain 100%}
+   @keyframes w2{0%,42%{clip-path:inset(100% 0 0 0)}60%,100%{clip-path:inset(0)}}
+   .chg{animation:c1 linear both;animation-timeline:--biz;animation-range:entry 20% contain 60%}
+   @keyframes c1{from{transform:translateY(-30vh) rotate(-6deg)}36%{transform:none}to{transform:translateY(-24px) rotate(2deg)}}
+   .ph{animation:p linear both;animation-timeline:--biz;animation-range:contain 45% contain 72%}
+   .ph:nth-child(2){animation-range:contain 49% contain 78%}.ph:nth-child(3){animation-range:contain 54% contain 84%}
+   @keyframes p{from{transform:translateY(70vh)}to{transform:none}}
+   .an{position:absolute;left:0;width:1px;height:1px}.an1{top:2vh}.an2{top:206vh}
+  }
+  @media(max-width:899px){
+   .brand{animation:showm linear both;animation-timeline:scroll(root);animation-range:calc(var(--mt) + 40px) calc(var(--mt) + 70px)}@keyframes showm{from{opacity:0}}
+   .st>*{animation:mu linear backwards;animation-timeline:view();animation-range:entry 0% cover 42%}@keyframes mu{from{transform:translateY(56px)}}
+  }
+  /* 公司概要的線條依序畫出 */
+  .pf div{border:0;background:linear-gradient(var(--line),var(--line)) 0 100%/100% 1px no-repeat;animation:draw linear backwards;animation-timeline:view();animation-range:entry 0% entry 260%}@keyframes draw{from{background-size:0 1px}}
+ }
+}
+/* 英文版：字標較長，字級縮小 */
+:root{--wf:clamp(40px,6vw,96px)}h1,h2,h3{line-height:1.3}.hero h1{line-height:1.35}body{line-height:1.7;font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"PingFang TC",sans-serif}.way p{line-height:1.65!important;max-width:30em!important}
+</style>
 </head>
-<body class="page-home" data-self="index-en.html">
-<a class="skip" href="#main">Skip to main content</a>
-<header class="site-header">
-  <div class="wrap header-inner">
-    <a class="wordmark" href="index-en.html" aria-label="Sunrise Growth Co., Ltd. home"><span class="zh" lang="zh-Hant">旭禾山有限公司</span><span class="en">Sunrise Growth Co., Ltd.</span></a>
-    <nav class="nav" aria-label="Main">
-      <ul class="nav-main">
-        <li><a href="index-en.html" aria-current="page">Home</a></li>
-        <li><a href="index-en.html#about">About</a></li>
-        <li><a href="index-en.html#business">Business</a></li>
-        <li><a href="index-en.html#principles">Principles</a></li>
-        <li><a href="index-en.html#contact">Contact</a></li>
-      </ul>
-      <div class="nav-app">
-        <button class="nav-app-toggle" type="button" aria-expanded="false" aria-controls="app-menu"><span class="nav-app-label">Apps</span></button>
-        <ul class="nav-menu" id="app-menu">
-          <li class="nav-menu-head">Wenjiao</li>
-          <li><a href="wenjiao-en.html">About Wenjiao</a></li>
-          <li><a href="support-en.html">Support</a></li>
-          <li><a href="privacy-en.html">Privacy Policy</a></li>
-          <li class="nav-menu-head">Bubble Tea Rush</li>
-          <li><a href="bubble-tea-rush-en.html">About the game</a></li>
-          <li><a href="bubble-tea-rush-support-en.html">Support</a></li>
-          <li><a href="bubble-tea-rush-privacy-en.html">Privacy Policy</a></li>
-        </ul>
-      </div>
-    </nav>
-    <a class="lang-switch" href="index.html" hreflang="zh-Hant" lang="zh-Hant" aria-label="切換為中文">中文</a>
-  </div>
-</header>
+<body>
+<a class="skip" href="#business">Skip to main content</a>
+<header class="hd"><a class="brand" href="#top" aria-label="Sunrise Growth Co., Ltd.">Sunrise Growth</a>
+<nav class="nav" aria-label="Main"><a href="#business">Business</a><a href="#principles">Principles</a><a href="#about">Company</a><a href="#contact">Contact</a><a class="lang" href="index.html" lang="zh-Hant" hreflang="zh-Hant" aria-label="切換為中文">中文</a></nav>
+<details class="mnav"><summary>Menu</summary><nav aria-label="Main"><a href="#business">Business</a><a href="#principles">Principles</a><a href="#about">Company</a><a href="#contact">Contact</a><a class="lang" href="index.html" lang="zh-Hant" hreflang="zh-Hant" aria-label="切換為中文">中文</a></nav></details></header>
+<main id="top">
+<section class="hero"><div class="mark" aria-hidden="true">Sunrise Growth</div>
+<div class="t"><h1><span class="ln"><span>A Taiwanese company in</span></span><span class="ln"><span>travel goods and digital products</span></span></h1>
+<p>We run the travel goods brand DAWNVIAN and develop our own mobile apps.</p></div></section>
 
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-<symbol id="dv" viewBox="28 19 892 101"><g fill="currentColor"><path d="M0 0 C66.282 0 66.282 0 83 16 C92.411 25.907 95.537 38.721 95.277 52.012 C94.691 64.106 88.966 76.123 80.086 84.344 C63.178 97.769 45.213 97.548 24.562 97.25 C16.457 97.168 8.351 97.085 0 97 C0 64.99 0 32.98 0 0 Z M19 18 C19 38.13 19 58.26 19 79 C32.524 81.254 50.024 82.012 62.004 74.473 C69.38 69.031 73.236 63.175 75.75 54.375 C76.639 45.931 75.447 37.357 70.215 30.367 C63.717 23.054 56.599 19.6 47 18 C37.76 18 28.52 18 19 18 Z " transform="translate(30,21)"/><path d="M0,0 L16,0 L61,97 L40,97 L31,75 L-14,75 L-23,97 L-43,97 Z M8,24 L-6,58 L23,58 Z" transform="translate(183,21)"/><path d="M0,0 L11,1 L36,67 L59,1 L79,1 L46,97 L28,97 L4,34 L-20,97 L-38,97 L-71,1 L-51,1 L-28,67 L-4,2 Z" transform="translate(321,21)"/><path d="M0,0 L16,0 L60,97 L40,97 L31,75 L-14,75 L-23,97 L-43,97 Z M7,25 L-6,58 L23,58 L9,25 Z" transform="translate(746,21)"/><path d="M0,0 L16,0 L68,62 L69,0 L88,0 L88,96 L71,96 L20,33 L18,33 L18,96 L-1,95 Z" transform="translate(425,22)"/><path d="M0,0 L21,0 L49,69 L78,0 L98,0 L58,96 L40,96 Z" transform="translate(537,22)"/><path d="M0,0 L19,0 L19,96 L0,96 Z" transform="translate(660,22)"/><path d="M0,0 L17,0 L68,62 L69,0 L88,0 L88,96 L71,96 L20,35 L19,96 L0,96 Z" transform="translate(829,22)"/></g></symbol>
-</defs></svg>
+<section class="biz" id="business" aria-label="Business"><i class="an an1" id="b1"></i><i class="an an2" id="b2"></i>
+<div class="pin"><nav class="bl" aria-label="Our two businesses"><a href="#b1">Travel goods</a><a href="#b2">Digital products</a></nav>
+<article class="sc s1"><div class="tx"><h3>Travel goods</h3><p>DAWNVIAN is our own brand. It starts with two things every trip abroad involves: charging and packing.</p><ul><li><h4>200W GaN Smart Universal Travel Charger</h4><p>Crowdfunding on zeczec from 25 December 2026</p></li><li><h4>Travel vacuum storage bag</h4><p>Built-in air pump, in development</p></li></ul></div>
+<div class="st"><img class="chg" src="dv-200w-float.webp" width="1200" height="1200" alt="DAWNVIAN 200W GaN Smart Universal Travel Charger"></div></article>
+<article class="sc s2"><div class="tx"><h3>Digital products</h3><p>We design and develop our apps ourselves. So far they cover lifestyle and games.</p><ul><li><h4>Wenjiao</h4><p>Moon blocks, temple lots, worship and the farmer’s almanac, available on the App Store</p><a href="wenjiao-en.html">About Wenjiao</a></li><li><h4>Bubble Tea Rush</h4><p>A drink-making game set in a bubble tea shop, coming soon</p><a href="bubble-tea-rush-en.html">About the game</a></li></ul></div>
+<div class="st"><img class="ph" src="shot-jiao-en.jpg" alt="Moon blocks screen in Wenjiao"><img class="ph" src="shot-altar-en.jpg" alt="Worship screen in Wenjiao"><img class="ph" src="bubble-tea-rush-play-en.jpg" alt="Gameplay in Bubble Tea Rush"></div></article></div></section>
 
-<main id="main">
-  <section class="hero" id="top" aria-labelledby="company-statement">
-    <div class="wrap">
-      <h1 id="company-statement" class="h1-statement">Our own brands, digital products and retail, each built steadily for the long term.</h1>
-      <div class="hero-foot solo">
-        <p class="hero-meta">Founded in Taiwan, March&nbsp;2025</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="about" aria-labelledby="about-title">
-    <div class="wrap row">
-      <h2 class="label" id="about-title">About<span lang="zh-Hant">關於我們</span></h2>
-      <div>
-        <p class="statement">Sunrise Growth Co., Ltd. is a limited company in Taiwan, founded in March&nbsp;2025. We value steady work and lasting trust.</p>
-        <p class="body">We have three lines of business: travel accessories under our own brand, DAWNVIAN; apps for health, lifestyle, fitness and games; and intimate wellness retail.</p>
-        <dl class="facts-row">
-          <div><dt>Chinese name</dt><dd lang="zh-Hant">旭禾山有限公司</dd></div>
-          <div><dt>Founded</dt><dd>March 2025</dd></div>
-          <div><dt>Contact</dt><dd><a class="u" href="mailto:service@sunrise-growth.com">service@sunrise-growth.com</a></dd></div>
-        </dl>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="business" aria-labelledby="business-title">
-    <div class="wrap">
-      <div class="row">
-        <h2 class="label" id="business-title">Business<span lang="zh-Hant">事業版圖</span></h2>
-        <div>
-          <p class="statement">Three lines of business: travel accessories, digital products and intimate wellness.</p>
-        </div>
-      </div>
-
-      <article class="group" aria-labelledby="g-travel">
-        <div class="group-head">
-          <h3 class="group-name" id="g-travel">Travel accessories<span lang="zh-Hant">旅行周邊</span></h3>
-          <div>
-            <svg class="dv-logo" role="img" aria-label="DAWNVIAN"><use href="#dv"/></svg>
-            <p class="slogan">On every journey, what matters most is being there with you.</p>
-            <p class="g-desc">Sunrise Growth’s own brand of travel accessories.</p>
-          </div>
-        </div>
-        <dl class="report">
-          <div class="r-row">
-            <dt>What we do</dt>
-            <dd>
-              <p class="r-text">A growing range for the whole trip: getting ready before you leave, what you need on the move, and settling in when you arrive.</p>
-              <p class="r-sub">The idea behind the brand is simple: make travel gear that fits how people actually travel, so they can save their energy for the journey itself.</p>
-            </dd>
-          </div>
-          <div class="r-row">
-            <dt>Approach</dt>
-            <dd>
-              <p class="r-text">Every product is planned around four principles.</p>
-              <dl class="tenets">
-                <div><dt>Easy to organize</dt><dd>Packs neatly, and is easy to find and reach when you need it.</dd></div>
-                <div><dt>Easy to carry</dt><dd>Size and weight are weighed carefully to lighten the load.</dd></div>
-                <div><dt>Easy to use</dt><dd>Clear and intuitive to operate.</dd></div>
-                <div><dt>Easy to pair</dt><dd>Made to work with what you already bring along.</dd></div>
-              </dl>
-            </dd>
-          </div>
-          <div class="r-row">
-            <dt>Progress</dt>
-            <dd>
-              <p class="r-text">Within three months of its founding, the brand had put more than ten products into mass production.</p>
-              <p class="r-sub">The first is the DAWNVIAN 200W GaN Smart Universal Travel Charger. It combines a travel adapter and a charger in one, so your laptop, phone and tablet can charge together abroad, with one less thing in your bag.</p>
-              <div class="gallery gallery-wide">
-                <figure><span class="box"><img class="on-white" src="dv-product-front.jpg" width="960" height="955" loading="lazy" decoding="async" alt="DAWNVIAN 200W GaN Smart Universal Travel Charger"></span><figcaption>200W GaN Smart Universal Travel Charger</figcaption></figure>
-                <figure><span class="box"><img class="on-white" src="dv-product-2.jpg" width="449" height="815" loading="lazy" decoding="async" alt="DAWNVIAN product"></span></figure>
-              </div>
-            </dd>
-          </div>
-          <div class="r-row">
-            <dt>Coming next</dt>
-            <dd>
-              <p class="r-text">Next is a travel vacuum storage bag, with the pump built into the bag itself.</p>
-              <p class="r-sub">Pack your clothes, draw out the air and they press down flat, with no separate pump to carry. It comes in two designs.</p>
-              <div class="gallery">
-                <figure><span class="box"><img class="on-white" src="dv-bag-a.jpg" width="620" height="960" loading="lazy" decoding="async" alt="DAWNVIAN travel vacuum storage bag in khaki and black"></span></figure>
-                <figure><span class="box"><img class="on-white" src="dv-bag-c.jpg" width="698" height="958" loading="lazy" decoding="async" alt="DAWNVIAN travel vacuum storage bag in grey and navy"></span></figure>
-              </div>
-            </dd>
-          </div>
-        </dl>
-      </article>
-
-      <article class="group" aria-labelledby="g-digital">
-        <div class="group-head">
-          <h3 class="group-name" id="g-digital">Digital products<span lang="zh-Hant">數位產品</span></h3>
-          <div>
-            <p class="app-title">App development</p>
-            <p class="g-desc">Apps for health, lifestyle, fitness and games.</p>
-          </div>
-        </div>
-        <dl class="report">
-          <div class="r-row">
-            <dt>What we do</dt>
-            <dd>
-              <p class="r-text">We start from everyday life. Our first, Wenjiao (<span lang="zh-Hant">問筊</span>), is a lifestyle app that lets you experience traditional temple culture with your own hands.</p>
-            </dd>
-          </div>
-          <div class="r-row">
-            <dt>Approach</dt>
-            <dd>
-              <p class="r-text">We respect people’s time and privacy. Here is how Wenjiao does it:</p>
-              <dl class="tenets">
-                <div><dt>No sign-up</dt><dd>Open it and start. No account needed.</dd></div>
-                <div><dt>Data stays on the phone</dt><dd>Records and personal details are stored only on your own iPhone.</dd></div>
-                <div><dt>No ads</dt><dd>Anonymous usage statistics are sent only if people agree to share them.</dd></div>
-                <div><dt>Three languages</dt><dd>English, Traditional Chinese and Simplified Chinese, on iPhone and Apple&nbsp;Watch.</dd></div>
-              </dl>
-            </dd>
-          </div>
-          <div class="r-row">
-            <dt>Progress</dt>
-            <dd>
-              <p class="r-text">Our first app, Wenjiao (<span lang="zh-Hant">問筊</span>), is now available on the App&nbsp;Store.</p>
-              <a class="store-badge" href="https://apps.apple.com/tw/app/apple-store/id6839484883?l=en-GB&amp;pt=129876450&amp;ct=website&amp;mt=8"><img src="appstore-badge-en.svg" width="132" height="44" alt="Download on the App Store"></a>
-              <p class="r-sub">A hands-on simulation of traditional temple rituals. Cast moon blocks, draw a lot, set out offerings, check the farmer’s almanac each day and join the Cup Contest each week. <a class="u" href="wenjiao-en.html">More about Wenjiao</a></p>
-              <div class="shots">
-                <figure class="shot"><span class="box"><img src="shot-jiao-en.jpg" width="600" height="1304" loading="lazy" decoding="async" alt="Wenjiao’s moon blocks screen: Mazu in her shrine, with a pair of moon blocks and a Start asking button on the altar"></span><figcaption>Moon blocks</figcaption></figure>
-                <figure class="shot"><span class="box"><img src="shot-lot-en.jpg" width="600" height="1304" loading="lazy" decoding="async" alt="Wenjiao’s lot screen: Lot 1 of the Sixty Jiazi lots, four lines of Chinese verse in vertical text with the meaning in English below"></span><figcaption>Draw a lot</figcaption></figure>
-                <figure class="shot"><span class="box"><img src="shot-altar-en.jpg" width="600" height="1304" loading="lazy" decoding="async" alt="Wenjiao’s worship screen: fruit, peach buns and flowers on the altar before Mazu"></span><figcaption>Worship</figcaption></figure>
-              </div>
-            </dd>
-          </div>
-          <div class="r-row" id="game">
-            <dt>Coming next</dt>
-            <dd>
-              <p class="r-text">Next is a game, <a class="u" href="bubble-tea-rush-en.html">Bubble Tea Rush</a>, coming soon to the App&nbsp;Store.</p>
-              <p class="r-sub">A quick, one-handed drink-making game. Check the order, make it step by step, and hand it over before anyone gets grumpy. There are 200 levels, 20 shops, and 99 drinks and snacks to learn.</p>
-              <div class="shots">
-                <figure class="shot"><span class="box"><img src="bubble-tea-rush-play-en.jpg" width="600" height="1304" loading="lazy" decoding="async" alt="Gameplay: the barista makes drinks for animal customers waiting at the counter"></span><figcaption>Make drinks</figcaption></figure>
-                <figure class="shot"><span class="box"><img src="bubble-tea-rush-map-en.jpg" width="600" height="1304" loading="lazy" decoding="async" alt="Level map: levels along a winding path"></span><figcaption>200 levels</figcaption></figure>
-                <figure class="shot"><span class="box"><img src="bubble-tea-rush-outfit-en.jpg" width="600" height="1304" loading="lazy" decoding="async" alt="Outfits screen: the barista in a fancy outfit"></span><figcaption>Dress up</figcaption></figure>
-              </div>
-            </dd>
-          </div>
-        </dl>
-      </article>
-
-      <article class="group group-sm" aria-labelledby="g-retail">
-        <div class="group-head">
-          <h3 class="group-name" id="g-retail">Intimate Wellness<span lang="zh-Hant">親密生活用品</span></h3>
-          <div>
-            <p class="sm-brand"><strong>Explorers Residence</strong>Intimate wellness retail.</p>
-            <p class="sm-desc">Run from a retailer’s point of view, with care for product quality and customer trust.</p>
-            <dl class="sm-report">
-              <div><dt>Progress</dt><dd>Revenue passed NT$1 million in its first year.</dd></div>
-              <div><dt>Coming next</dt><dd>Actively expanding into physical stores.</dd></div>
-            </dl>
-          </div>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <section class="section" id="principles" aria-labelledby="principles-title">
-    <div class="wrap row">
-      <h2 class="label" id="principles-title">Principles<span lang="zh-Hant">經營理念</span></h2>
-      <div>
-        <p class="statement">Three businesses, one way of working.</p>
-        <dl class="tenets tenets-lg">
-          <div><dt>Practical</dt><dd>We start from real needs: understand when and how people will use something, then decide what to make and what to leave out.</dd></div>
-          <div><dt>Quality</dt><dd>We take care of the details, and would rather take a little longer so that what reaches customers holds up in use.</dd></div>
-          <div><dt>Trust</dt><dd>We only promise what we can deliver, and we deliver what we promise. Long-term trust is built one exchange at a time.</dd></div>
-          <div><dt>Privacy</dt><dd>We respect everyone’s privacy: we take only the information we truly need, and leave the rest.</dd></div>
-        </dl>
-      </div>
-    </div>
-  </section>
-
-  <section class="section contact" id="contact" aria-labelledby="contact-title">
-    <div class="wrap row">
-      <h2 class="label" id="contact-title">Contact<span lang="zh-Hant">聯絡我們</span></h2>
-      <div>
-        <a class="mail u" href="mailto:service@sunrise-growth.com">service@sunrise-growth.com</a>
-        <p class="note">For partnerships, product questions or any suggestions, please write to us.</p>
-        <p class="note">For help with the Wenjiao app, you can also start with <a class="u" href="support-en.html">Support &amp; FAQ</a>.</p>
-        <p class="note">For help with Bubble Tea Rush, see <a class="u" href="bubble-tea-rush-support-en.html">Help &amp; Support</a>.</p>
-      </div>
-    </div>
-  </section>
+<section class="row way" id="principles"><h2>Principles</h2><p>We first learn when and how a product will be used, then decide what to make. We describe only what our products can do, and we value long-term relationships with customers and partners.</p></section>
+<section class="row" id="about"><h2>Company</h2><dl class="pf"><div><dt>Company name</dt><dd>Sunrise Growth Co., Ltd.</dd></div><div><dt>Chinese name</dt><dd lang="zh-Hant">旭禾山有限公司</dd></div><div><dt>Founded</dt><dd>March 2025</dd></div><div><dt>Location</dt><dd>Taiwan</dd></div></dl></section>
+<section class="row" id="contact"><h2>Contact</h2><div><p>For partnerships or any questions about our products, please write to us.</p><a class="mail" href="mailto:service@sunrise-growth.com">service@sunrise-growth.com</a></div></section>
 </main>
-
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="footer-inner">
-      <p class="wordmark"><span class="zh" lang="zh-Hant">旭禾山有限公司</span><span class="en">Sunrise Growth Co., Ltd.</span></p>
-      <nav class="footer-links" aria-label="Footer">
-        <a href="index-en.html#about">About</a>
-        <a href="index-en.html#business">Business</a>
-        <a href="index-en.html#principles">Principles</a>
-        <a href="wenjiao-en.html">Wenjiao</a>
-        <a href="support-en.html">Support</a>
-        <a href="privacy-en.html">Privacy</a>
-        <a href="bubble-tea-rush-en.html">Bubble Tea Rush</a>
-        <a href="mailto:service@sunrise-growth.com">service@sunrise-growth.com</a>
-      </nav>
-    </div>
-    <p class="copyright">© 2026 Sunrise Growth Co., Ltd. <span lang="zh-Hant">旭禾山有限公司</span></p>
-    <p class="trademark">Apple, the Apple logo, iPhone and Apple Watch are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</p>
-  </div>
-</footer>
-</body>
-</html>
+<footer class="ft"><p>© 2026 Sunrise Growth Co., Ltd.</p><p>App Store is a service mark of Apple Inc.</p></footer>
+<script>
+/* 手機選單：點了連結就收起來 */
+document.querySelector('.mnav').addEventListener('click',function(e){if(e.target.closest('a'))this.open=false})
+</script>
+</body></html>
