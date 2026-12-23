@@ -1,8 +1,10 @@
 /* 「爆單!手搖店長」九頁（中、英、日各三頁）才有的樣式，接在 site.css 後面，不改原本的樣式 */
 
 /* ===== 選單的小標題（site.css 最後面有一樣的一段，要改就兩邊一起改）===== */
-.nav .nav-menu .nav-menu-head { padding: 4px 0 2px; font-size: 12px; letter-spacing: .1em; color: var(--ink); white-space: nowrap; }
-.nav .nav-menu li + .nav-menu-head { margin-top: 12px; padding-top: 14px; border-top: 1px solid var(--hair); }
+.nav .nav-app .nav-menu { padding: 12px 24px; }
+.nav .nav-menu a { padding: 4px 0; }
+.nav .nav-menu .nav-menu-head { padding: 2px 0; font-size: 12px; letter-spacing: .1em; color: var(--ink); white-space: nowrap; }
+.nav .nav-menu li + .nav-menu-head { margin-top: 8px; padding-top: 10px; border-top: 1px solid var(--hair); }
 /* ===== 選單的小標題結束 ===== */
 
 /* 公司名稱只有英文一行，字比原本的第二行大一點 */
