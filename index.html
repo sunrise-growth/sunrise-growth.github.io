@@ -125,6 +125,9 @@ h4{font-size:17px;font-weight:600;color:var(--ink);line-height:1.6}
   .pf div{border:0;background:linear-gradient(var(--line),var(--line)) 0 100%/100% 1px no-repeat;animation:draw linear backwards;animation-timeline:view();animation-range:entry 0% entry 260%}@keyframes draw{from{background-size:0 1px}}
  }
 }
+/* 數位產品有三項：視窗不高時把連結移到名稱右邊、收緊間距，文字才不會疊到左上角的標題 */
+@media(min-width:900px) and (min-height:640px) and (max-height:899px){.s2 li{display:grid;grid-template-columns:1fr auto;column-gap:16px;padding:10px 0;font-size:15px;line-height:1.55}.s2 li a{grid-column:2;grid-row:1;align-self:center;font-size:14px}.s2 li p{grid-column:1/-1}.s2 ul{margin-top:14px}.s2 .tx{padding-bottom:28px}}
+@media(min-width:900px) and (min-height:640px) and (max-height:759px){.s2 .tx>p{display:none}}
 </style>
 </head>
 <body>
@@ -141,7 +144,7 @@ h4{font-size:17px;font-weight:600;color:var(--ink);line-height:1.6}
 <div class="pin"><nav class="bl" aria-label="兩個事業"><a href="#b1">旅行用品</a><a href="#b2">數位產品</a></nav>
 <article class="sc s1"><div class="tx"><h3>旅行用品</h3><p>DAWNVIAN 是旭禾山的自有品牌，從充電和收納這兩件出國都會碰到的事做起。</p><ul><li><h4>200W GaN 智慧萬用旅行充電器</h4><p>2026 年 12 月 25 日起在嘖嘖集資</p></li><li><h4>旅行真空收納袋</h4><p>內建抽氣泵，開發中</p></li></ul></div>
 <div class="st"><img class="chg" src="dv-200w-float.webp" width="1200" height="1200" alt="DAWNVIAN 200W GaN 智慧萬用旅行充電器"></div></article>
-<article class="sc s2"><div class="tx"><h3>數位產品</h3><p>App 由公司自行設計與開發，目前有生活與遊戲兩類。</p><ul><li><h4>問筊</h4><p>擲筊、抽籤、參拜與農民曆，已在 App Store 上架</p><a href="wenjiao.html">問筊介紹</a></li><li><h4>爆單!手搖店長</h4><p>手搖飲料店經營遊戲，即將上架</p><a href="bubble-tea-rush.html">遊戲介紹</a></li></ul></div>
+<article class="sc s2"><div class="tx"><h3>數位產品</h3><p>App 由公司自行設計與開發，目前有生活與遊戲兩類。</p><ul><li><h4>問筊</h4><p>擲筊、抽籤、參拜與農民曆，已在 App Store 上架</p><a href="wenjiao.html">問筊介紹</a></li><li><h4>爆單!手搖店長</h4><p>手搖飲料店經營遊戲，即將上架</p><a href="bubble-tea-rush.html">遊戲介紹</a></li><li><h4>築路之城</h4><p>鋪路、蓋房子的城市建造遊戲，開發中</p><a href="one-road-town.html">遊戲介紹</a></li></ul></div>
 <div class="st"><img class="ph" src="shot-jiao.jpg" alt="問筊的擲筊畫面"><img class="ph" src="shot-altar.jpg" alt="問筊的參拜畫面"><img class="ph" src="bubble-tea-rush-play-zh.jpg" alt="爆單!手搖店長的遊戲畫面"></div></article></div></section>
 
 <section class="row way" id="principles"><h2>經營理念</h2><p>我們先了解產品會在什麼情況下使用，再決定要做什麼。對外的說明以做得到的為準，也重視和顧客、合作夥伴的長期關係。</p></section>

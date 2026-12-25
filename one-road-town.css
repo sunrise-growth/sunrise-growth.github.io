@@ -1,0 +1,18 @@
+/* 「築路之城」六頁才有的樣式，接在 site.css、bubble-tea-rush.css 後面。這款遊戲是橫的，影片和畫面都改成橫式 */
+.page-land .hero-app { grid-template-columns: 1fr; gap: 44px; }
+.page-land .hero-app-text { padding-top: 24px; }
+.page-land .hero-app .hero-foot { margin-top: 32px; }
+.page-land .film { width: 100%; margin: 0 0 56px; }
+.page-land .film-video { aspect-ratio: 1280 / 590; border-radius: 28px; box-shadow: 0 0 0 1px var(--edge); background: #7fae6a; }
+.shots-land { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: none; gap: 32px 24px; }
+.shots-land .shot .box { aspect-ratio: 1400 / 527; border-radius: 16px; }
+.shots-land .shot img { width: 100%; border-radius: 16px; }
+.shots-land .shot figcaption { margin-top: 12px; text-align: center; }
+@media (max-width: 820px) {
+  .page-land .hero-app { gap: 28px; }
+  .page-land .hero-app-text { padding-top: 0; }
+  .page-land .film { width: 100%; margin: 0 0 36px; }
+  .page-land .film-video { border-radius: 14px; }
+  .shots-land { grid-template-columns: 1fr; gap: 22px; }
+  .shots-land .shot .box, .shots-land .shot img { border-radius: 12px; }
+}
