@@ -271,6 +271,10 @@ html[lang="en"] .film-sound { letter-spacing: .04em; }
 .store-badge img { display: block; width: auto; height: 44px; }
 .store-badge:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
 .hero-meta .store-badge { margin-top: 14px; }
+/* Google Play 下載圖示：Google 的官方原圖，圖示和 App Store 一樣高（44px）。原圖自帶空白，中文只有上下、英文四邊都有，用負的邊距收掉 */
+.play-badge img { width: 149.6px; max-width: none; height: 57.9px; margin: -6.95px 0; }
+:lang(en) .play-badge img { width: 169.2px; height: 65.5px; margin: -10.7px -11px; }
+.hero-meta .play-badge { margin-left: 12px; }
 .r-text + .store-badge { margin: 22px 0 8px; }
 
 /* wrapping of Chinese display lines */
